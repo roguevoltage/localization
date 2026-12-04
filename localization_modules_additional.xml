@@ -1009,7 +1009,7 @@
 	<string lang="zh-tw">在回合開始時，如果擁有者有$2$點或更少HP，$nobr$執行 $randomboost$$/nobr$.$p$$reminder-randomboost$</string>
 	<string lang="uk">На початку ходу, якщо у власника є $2$ або менше HP, $nobr$виконайте $randomboost$$/nobr$.$p$$reminder-randomboost$</string>
 </set>
-<set id="description-module-passivepassthroughbooster-proximity">
+<set id="description-module-passiveboostmulti-proximity">
 	<string lang="de">Zu Beginn des Zuges, wenn sich ein anderer Kampfteilnehmer auf demselben Zeitschritt wie der Character befindet, führe $nobr$$randomboost$$/nobr$ durch.$p$$reminder-randomboost$</string>
 	<string lang="en">At the beginning of turn, if there is another combatant on the same time step as the owner, $nobr$perform $randomboost$$/nobr$.$p$$reminder-randomboost$</string>
     <string lang="fr">Au début du tour, s'il y a un autre combattant sur le même pas de temps que le propriétaire, $nobr$effectuez $randomboost$$/nobr$.$p$$reminder-randomboost$</string>
