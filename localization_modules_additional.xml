@@ -1022,6 +1022,45 @@
     <string lang="zh-tw">在回合開始時，如果有其他戰鬥員與擁有者處於同一時間步，$nobr$執行 $randomboost$$/nobr$.$p$$reminder-randomboost$</string>
     <string lang="uk">На початку ходу, якщо є інший учасник бою на тому ж часовому кроці, що і власник, $nobr$виконайте $randomboost$$/nobr$.$p$$reminder-randomboost$</string>
 </set>
+<set id="description-module-passiveboostmulti-berserk">
+	<string lang="de">Zu Beginn des Zuges, wenn der Besitzer $3$ oder weniger HP hat, führe $nobr$$randomboost$$/nobr$ durch.$p$$reminder-randomboost$</string>
+	<string lang="en">At the beginning of turn, if the owner has $3$ or less HP, $nobr$perform $randomboost$$/nobr$.$p$$reminder-randomboost$</string>
+	<string lang="fr">Au début du tour, si le propriétaire a $3$ HP ou moins, $nobr$effectuez $randomboost$$/nobr$.$p$$reminder-randomboost$</string>
+	<string lang="zh">在回合开始时，如果拥有者有$3$点或更少HP，$nobr$执行 $randomboost$$/nobr$.$p$$reminder-randomboost$</string>
+	<string lang="jp">ターン開始時、所有者のHPが$3$以下の場合、$nobr$$randomboost$$/nobr$を行う。$p$$reminder-randomboost$</string>
+	<string lang="ru">В начале хода, если у владельца $3$ или меньше HP, $nobr$выполните $randomboost$$/nobr$.$p$$reminder-randomboost$</string>
+	<string lang="es">Al comienzo del turno, si el propietario tiene $3$ o menos HP, $nobr$realiza $randomboost$$/nobr$.$p$$reminder-randomboost$</string>
+	<string lang="kr">턴 시작 시, 소유자의 HP가 $3$ 이하인 경우, $nobr$$randomboost$$/nobr$를 수행합니다.$p$$reminder-randomboost$</string>
+	<string lang="pt-br">No início do turno, se o proprietário tiver $3$ ou menos HP, $nobr$execute $randomboost$$/nobr$.$p$$reminder-randomboost$</string>
+	<string lang="zh-tw">在回合開始時，如果擁有者有$3$點或更少HP，$nobr$執行 $randomboost$$/nobr$.$p$$reminder-randomboost$</string>
+	<string lang="uk">На початку ходу, якщо у власника є $3$ або менше HP, $nobr$виконайте $randomboost$$/nobr$.$p$$reminder-randomboost$</string>
+</set>
+<set id="description-module-passiveboostmulti-debuff">
+	<string lang="de">Zu Beginn des Zuges, wenn sich auf diesem Rack ein Modul mit $nobr$&lt;sprite name="debuff" tint=1&gt;$b$Elementar-Debuff$/b$$/nobr$ befindet, führe $nobr$$randomboost$$/nobr$ durch.$p$$reminder-randomboost$</string>
+	<string lang="en">At the beginning of turn, if there is a module with an $nobr$&lt;sprite name="debuff" tint=1&gt;$b$Elemental Debuff$/b$$/nobr$ on this rack, $nobr$perform $randomboost$$/nobr$.$p$$reminder-randomboost$</string>
+    <string lang="fr">Au début du tour, s'il y a un module avec un $nobr$&lt;sprite name="debuff" tint=1&gt;$b$Debuff Élémentaire$/b$$/nobr$ sur ce rack, $nobr$effectuez $randomboost$$/nobr$.$p$$reminder-randomboost$</string>
+    <string lang="zh">在回合开始时，如果此模架上有一个带有$nobr$&lt;sprite name="debuff" tint=1&gt;$b$元素减益$/b$$/nobr$的模块，$nobr$执行 $randomboost$$/nobr$.$p$$reminder-randomboost$</string>
+    <string lang="jp">ターン開始時、このラックに$nobr$&lt;sprite name="debuff" tint=1&gt;$b$元素デバフ$/b$$/nobr$を持つモジュールがある場合、$nobr$$randomboost$$/nobr$を行う。$p$$reminder-randomboost$</string>
+    <string lang="ru">В начале хода, если на этой стойке есть модуль с $nobr$&lt;sprite name="debuff" tint=1&gt;$b$Элементальным Дебаффом$/b$$/nobr$, $nobr$выполните $randomboost$$/nobr$.$p$$reminder-randomboost$</string>
+    <string lang="es">Al comienzo del turno, si hay un módulo con un $nobr$&lt;sprite name="debuff" tint=1&gt;$b$Debuff Elemental$/b$$/nobr$ en este rack, $nobr$realiza $randomboost$$/nobr$.$p$$reminder-randomboost$</string>
+    <string lang="kr">턴 시작 시, 이 랙에 $nobr$&lt;sprite name="debuff" tint=1&gt;$b$원소 디버프$/b$$/nobr$를 가진 모듈이 있는 경우, $nobr$$randomboost$$/nobr$를 수행합니다.$p$$reminder-randomboost$</string>
+    <string lang="pt-br">No início do turno, se houver um módulo com um $nobr$&lt;sprite name="debuff" tint=1&gt;$b$Debuff Elemental$/b$$/nobr$ neste rack, $nobr$execute $randomboost$$/nobr$.$p$$reminder-randomboost$</string>
+    <string lang="zh-tw">在回合開始時，如果此模架上有一個帶有$nobr$&lt;sprite name="debuff" tint=1&gt;$b$元素減益$/b$$/nobr$的模組，$nobr$執行 $randomboost$$/nobr$.$p$$reminder-randomboost$</string>
+    <string lang="uk">На початку ходу, якщо на цій стійці є модуль з $nobr$&lt;sprite name="debuff" tint=1&gt;$b$Елементальним Дебафом$/b$$/nobr$, $nobr$виконайте $randomboost$$/nobr$.$p$$reminder-randomboost$</string>
+</set>
+<set id="description-module-passiveboostmulti-gravpos">
+	<string lang="de">Zu Beginn des Zuges, wenn der Besitzer $grav+short$ hat, führe $nobr$$randomboost$$/nobr$ durch.$p$$reminder-randomboost$</string>
+	<string lang="en">At the beginning of turn,$br$if the owner has $grav+short$, $nobr$perform $randomboost$$/nobr$.$p$$reminder-randomboost$</string>
+    <string lang="fr">Au début du tour, si le propriétaire a $grav+short$, $nobr$effectuez $randomboost$$/nobr$.$p$$reminder-randomboost$</string>
+    <string lang="zh">在回合开始时，如果拥有者有$grav+short$，$nobr$执行 $randomboost$$/nobr$.$p$$reminder-randomboost$</string>
+    <string lang="jp">ターン開始時、所有者が$grav+short$を持っている場合、$nobr$$randomboost$$/nobr$を行う。$p$$reminder-randomboost$</string>
+    <string lang="ru">В начале хода, если у владельца есть $grav+short$, $nobr$выполните $randomboost$$/nobr$.$p$$reminder-randomboost$</string>
+    <string lang="es">Al comienzo del turno, si el propietario tiene $grav+short$, $nobr$realiza $randomboost$$/nobr$.$p$$reminder-randomboost$</string>
+    <string lang="kr">턴 시작 시, 소유자가 $grav+short$를 가지고 있다면, $nobr$$randomboost$$/nobr$를 수행합니다.$p$$reminder-randomboost$</string>
+    <string lang="pt-br">No início do turno, se o proprietário tiver $grav+short$, $nobr$execute $randomboost$$/nobr$.$p$$reminder-randomboost$</string>
+    <string lang="zh-tw">在回合開始時，如果擁有者有$grav+short$，$nobr$執行 $randomboost$$/nobr$.$p$$reminder-randomboost$</string>
+    <string lang="uk">На початку ходу, якщо у власника є $grav+short$, $nobr$виконайте $randomboost$$/nobr$.$p$$reminder-randomboost$</string>
+</set>
 <set id="description-module-passivestatusredirector">
         <string lang="de">Wenn ein Modul auf diesem Rack einen $nobr$&lt;sprite name="debuff" tint=1&gt;$b$Elementar-Debuff$/b$$/nobr$ erhalten sollte, ändere das Ziel stattdessen zu einem anderen Modul deiner Wahl auf diesem Rack.$p$$reminder-onceperturn$</string>
         <string lang="en">Whenever a module on this rack should receive an $nobr$&lt;sprite name="debuff" tint=1&gt;$b$Elemental Debuff$/b$$/nobr$, change the target to another module on this rack instead.$p$$reminder-onceperturn$</string>
