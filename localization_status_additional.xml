@@ -23,6 +23,7 @@
         <string lang="es">Será destruido al final del turno, si la $energy$ almacenada es $0$.</string>
         <string lang="kr">소유자의 턴이 끝날 때, 저장된 $energy$가 $0$이면 파괴됩니다.</string>
         <string lang="pt-br">Será destruído no final do turno, se a $energy$ armazenada for $0$.</string>
+    	<string lang="zh-tw">如果儲存的$energy$為$0$，則在擁有者的回合結束時被摧毀。</string>
     	<string lang="uk">Буде знищений наприкінці ходу власника, якщо запасена $energy$ дорівнює $0$.</string>
 </set>
 <set id="description-status-modulelock-startingmodule-hardlock">
@@ -295,6 +296,7 @@
         <string lang="es">Implosión</string>
         <string lang="kr">내부 폭발</string>
         <string lang="pt-br">Implosão</string>
+    	<string lang="zh-tw">內爆</string>
     	<string lang="uk">Імплозія</string>
 </set>
 <set id="name-status-modulelock-startingmodule-hardlock">

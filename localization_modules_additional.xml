@@ -204,6 +204,7 @@
         <string lang="es">Genera $b$$SENSORVALUE$$/b$ $energy$ cada vez que un módulo está $outoforder$ o en $cooldown$.</string>
         <string lang="kr">모듈이 $outoforder$ 또는 $cooldown$일 때마다 $b$$SENSORVALUE$$/b$ $energy$를 생성합니다.</string>
         <string lang="pt-br">Gera $b$$SENSORVALUE$$/b$ $energy$ sempre que um módulo está $outoforder$ ou em $cooldown$.</string>
+        <string lang="zh-tw">每當一個模組 $outoforder$ 或 $cooldown$ 時，生成 $b$$SENSORVALUE$$/b$ $energy$。</string>
         <string lang="uk">Генерує $b$ $SENSORVALUE$ $/b$ $energy$ щоразу, коли модуль $outoforder$ або $cooldown$.</string>
 </set>
 <set id="description-module-collectormight">
@@ -211,6 +212,13 @@
 		<string lang="en">Generates $b$$SENSORVALUE$$/b$ $energy$ whenever a monster receives $might$.</string>
 		<string lang="fr">Génère $b$$SENSORVALUE$$/b$ $energy$ à chaque fois qu'un monstre reçoit $might$.</string>
         <string lang="zh">每当怪物被施加$might$，$br$产出$b$$SENSORVALUE$$/b$$energy$。</string>
+        <string lang="jp">モンスターが$might$を得るたびに、$b$$SENSORVALUE$$/b$ $energy$を生成します。</string>
+        <string lang="ru">Генерирует $b$$SENSORVALUE$$/b$ $energy$ каждый раз, когда монстр получает $might$.</string>
+        <string lang="es">Genera $b$$SENSORVALUE$$/b$ $energy$ cada vez que un monstruo recibe $might$.</string>
+        <string lang="kr">몬스터가 $might$를 얻을 때마다 $b$$SENSORVALUE$$/b$ $energy$를 생성합니다.</string>
+        <string lang="pt-br">Gera $b$$SENSORVALUE$$/b$ $energy$ sempre que um monstro recebe $might$.</string>
+        <string lang="zh-tw">每當怪物被施加$might$，$br$產出$b$$SENSORVALUE$$/b$$energy$。</string>
+        <string lang="uk">Генерує $b$$SENSORVALUE$$/b$ $energy$ щоразу, коли монстр отримує $might$.</string>
 </set>
 <set id="description-module-collectorshield">
 		<string lang="de">Erzeugt $b$$SENSORVALUE$$/b$ $energy$, immer wenn $damage$ durch $shield$ reduziert wird.</string>
@@ -421,7 +429,17 @@
 		<string lang="uk">Накладає на ціль $gravimmunity$.$p$(Тривалість: $energy$×3).</string>
 </set>
 <set id="description-module-effectorgiftbox">
+	<string lang="de">Stellt ein zufälliges $crownicon$$b$Seltenes$/b$ Modul her.</string>
 	<string lang="en">Constructs a random $crownicon$$b$Rare$/b$ module.</string>
+	<string lang="fr">Construit un module $crownicon$$b$Rare$/b$ aléatoire.</string>
+	<string lang="zh">制造一个随机$crownicon$$b$稀有$/b$模块。</string>
+	<string lang="jp">ランダムな$crownicon$$b$レア$/b$モジュール製造。</string>
+	<string lang="ru">Создает случайный $crownicon$$b$Редкий$/b$ модуль.</string>
+	<string lang="es">Construye un módulo $crownicon$$b$Raro$/b$ aleatorio.</string>
+	<string lang="kr">무작위 $crownicon$$b$희귀$/b$ 모듈을 조립합니다.</string>
+	<string lang="pt-br">Constrói um módulo $crownicon$$b$Raro$/b$ aleatório.</string>
+	<string lang="zh-tw">製造一個隨機$crownicon$$b$稀有$/b$模組。</string>
+	<string lang="uk">Створює випадковий $crownicon$$b$Рідкісний$/b$ модуль.</string>
 </set>
 <set id="description-module-effectorlightning">
 		<string lang="de">Lässt auf einem Zeitschritt deiner Wahl einen $lightning$ niedergehen, der allen Kampfteilnehmern darauf $damage$ zufügt.</string>
@@ -2193,12 +2211,21 @@
 		<string lang="es">Decelerador de Repetición $MODIFICATIONVALUE$</string>
         <string lang="kr">반복 감속기 $MODIFICATIONVALUE$</string>
 		<string lang="pt-br">Desacelerador de Repetição $MODIFICATIONVALUE$</string>
+		<string lang="zh-tw">重複減速器$MODIFICATIONVALUE$</string>
 		<string lang="uk">Повторюваний уповільнювач $MODIFICATIONVALUE$</string>
 </set>
 <set id="name-module-effectorgiftbox">
 	<string lang="de">Geschenkbox</string>
 	<string lang="en">Gift Box</string>
 	<string lang="fr">Boîte Cadeau</string>
+	<string lang="zh">礼盒</string>
+	<string lang="jp">ギフトボックス</string>
+	<string lang="ru">Подарочная коробка</string>
+	<string lang="es">Caja de Regalo</string>
+	<string lang="kr">선물 상자</string>
+	<string lang="pt-br">Caixa de Presente</string>
+	<string lang="zh-tw">禮盒</string>
+	<string lang="uk">Подарункова коробка</string>
 </set>
 <set id="name-module-effectorgravimmunity">
 		<string lang="de">Grav.-Immunitäts-Strahler $MODIFICATIONVALUE$</string>
