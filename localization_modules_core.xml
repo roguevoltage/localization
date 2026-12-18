@@ -823,13 +823,13 @@
 		<string lang="de">Immer wenn der Charakter $healing$ erhält, während er volle HP hat, füge einem zufälligen Gegner $1damage$ zu.</string>
 		<string lang="en">Whenever the owner receives $healing$ while they are at full HP, deal $1damage$ to a random enemy.</string>
 		<string lang="fr">Chaque fois que le propriétaire reçoit $healing$ alors que ses PV sont au maximum, infligez $1damage$ à un ennemi aléatoire.</string>
-		<string lang="zh">每当拥有者在HP已满时受到$healing$，$br$对一名随机敌人造成$1damage$。</string>
-		<string lang="jp">所有者がHP満タンの時に$healing$を受けるたび、$br$ランダムな敵に$1damage$。</string>
+		<string lang="zh">每当拥有者在HP已满时受到$healing$，对一名随机敌人造成$1damage$。</string>
+		<string lang="jp">所有者がHP満タンの時に$healing$を受けるたび、ランダムな敵に$1damage$。</string>
 		<string lang="ru">Когда владелец получает $healing$ при полном HP, нанесите $1damage$ случайному врагу.</string>
 		<string lang="es">Siempre que el propietario recibe $healing$ mientras tiene los PV al máximo, inflige $1damage$ a un enemigo aleatorio.</string>
 		<string lang="kr">소유자가 HP가 가득 찬 상태에서 $healing$을 받을 때마다, 무작위 적에게 $1damage$를 줍니다.</string>
 		<string lang="pt-br">Sempre que o dono recebe $healing$ enquanto estiver com PV cheio, cause $1damage$ a um inimigo aleatório.</string>
-		<string lang="zh-tw">每當擁有者在HP已滿時受到$healing$，$br$對一名隨機敵人造成$1damage$。</string>
+		<string lang="zh-tw">每當擁有者在HP已滿時受到$healing$，對一名隨機敵人造成$1damage$。</string>
 		<string lang="uk">Коли власник отримує $healing$, маючи повне HP, наносить $1damage$ випадковому ворогу.</string>
 </set>
 <set id="description-module-modifierenergyduplicator">
@@ -2181,6 +2181,58 @@
         <string lang="pt-br">Conversor Replicante</string>
         <string lang="zh-tw">複製轉換器</string>
         <string lang="uk">Реплікуючий перетворювач</string>
+</set>
+<set id="name-module-passiveboostmulti-proximity">
+		<string lang="de">Nitro-Fass: Nähe</string>
+		<string lang="en">Nitrous Vat: Proximity</string>
+        <string lang="fr">Cuve de Nitro: Proximité</string>
+        <string lang="zh">笑气罐：接近</string>
+        <string lang="jp">ナイトロタンク：近接</string>
+        <string lang="ru">Бак Нитро: Близость</string>
+        <string lang="es">Tanque de Nitro: Proximidad</string>
+        <string lang="kr">나이트로스 통: 근접</string>
+        <string lang="pt-br">Tanque de Nitro: Proximidade</string>
+        <string lang="zh-tw">笑氣罐：接近</string>
+        <string lang="uk">Бак нітро: близькість</string>
+</set>
+<set id="name-module-passiveboostmulti-berserk">
+		<string lang="de">Nitro-Fass: Berserk</string>
+		<string lang="en">Nitrous Vat: Berserk</string>
+		<string lang="fr">Cuve de Nitro: Berserker</string>
+		<string lang="zh">笑气罐：狂暴</string>
+		<string lang="jp">ナイトロタンク：狂戦士</string>
+		<string lang="ru">Бак Нитро: Берсерк</string>
+		<string lang="es">Tanque de Nitro: Berserker</string>
+		<string lang="kr">나이트로스 통: 광전사</string>
+		<string lang="pt-br">Tanque de Nitro: Berserker</string>
+		<string lang="zh-tw">笑氣罐：狂暴</string>
+		<string lang="uk">Бак нітро: берсерк</string>
+</set>
+<set id="name-module-passiveboostmulti-debuff">
+		<string lang="de">Nitro-Fass: Debuff</string>
+		<string lang="en">Nitrous Vat: Debuff</string>
+        <string lang="fr">Cuve de Nitro: Debuff</string>
+        <string lang="zh">笑气罐：减益</string>
+        <string lang="jp">ナイトロタンク：デバフ</string>
+        <string lang="ru">Бак Нитро: Дебафф</string>
+        <string lang="es">Tanque de Nitro: Debuff</string>
+        <string lang="kr">나이트로스 통: 디버프</string>
+        <string lang="pt-br">Tanque de Nitro: Debuff</string>
+        <string lang="zh-tw">笑氣罐：減益</string>
+        <string lang="uk">Бак нітро: дебафф</string>
+</set>
+<set id="name-module-passiveboostmulti-gravpos">
+		<string lang="de">Nitro-Fass: Grav.</string>
+		<string lang="en">Nitrous Vat: Grav.</string>
+        <string lang="fr">Cuve de Nitro: Grav.</string>
+        <string lang="zh">笑气罐：引力荷</string>
+        <string lang="jp">ナイトロタンク：重力電荷</string>
+        <string lang="ru">Бак Нитро: Грав.</string>
+        <string lang="es">Tanque de Nitro: Grav.</string>
+        <string lang="kr">나이트로스 통: 중력 전하</string>
+        <string lang="pt-br">Tanque de Nitro: Grav.</string>
+        <string lang="zh-tw">笑氣罐：引力荷</string>
+        <string lang="uk">Бак нітро: грав.</string>
 </set>
 <set id="name-module-passivecentrifuge" remarks="translate as Centrifuge">
         <string lang="de">Zentrifuge</string>
